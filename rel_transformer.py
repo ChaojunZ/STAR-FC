@@ -33,7 +33,7 @@ class RelationalSelfAttention(nn.Module):
         use_edge_bias: bool = True,
     ) -> None:
         super().__init__()
-        assert d_model % num_heads == 0, 
+        assert d_model % num_heads == 0 
         self.d_model = d_model
         self.num_heads = num_heads
         self.head_dim = d_model // num_heads
